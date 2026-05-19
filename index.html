@@ -3,30 +3,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gölge Hakikatler | Shadow Truths</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>Gölge Hakikatler | Dijital Düşünce Külliyatı</title>
+    <!-- Google Fonts: Cinzel Decorative / Outfit for modern, premium look -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Outfit:wght@200;400;600;800&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Mistik Kozmik Arka Plan Efektleri -->
     <div class="mist-container">
+        <div class="stars"></div>
         <div class="mist mist-1"></div>
         <div class="mist mist-2"></div>
+        <div class="mist mist-3"></div>
+    </div>
+
+    <!-- Ambient Sound Toggle (Optional Visual Control) -->
+    <div class="audio-control" id="audio-toggle" title="Mistik Ambiyans">
+        <svg viewBox="0 0 24 24" class="audio-icon sound-off" id="audio-icon">
+            <path fill="currentColor" d="M3,9H7L12,4V20L7,15H3V9M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.77 16.5,12M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.85 14,18.71V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23Z" />
+        </svg>
     </div>
 
     <main class="container">
         <header>
+            <div class="logo-area">
+                <span class="symbol">🌑</span>
+            </div>
             <h1>Gölge Hakikatler</h1>
             <p class="subtitle">Görünenin yalan söylediği, zıddiyetin gerçeği fısıldadığı yer.</p>
         </header>
 
+        <!-- Arama ve Hızlı Aksiyon Kontrolleri -->
+        <section class="controls-section">
+            <div class="search-box">
+                <span class="search-icon">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M9.5,3A6.5,6.5 0 0,1 16,9.5C16,11.11 15.41,12.59 14.44,13.73L14.71,14H15.5L20.5,19L19,20.5L14,15.5V14.71L13.73,14.44C12.59,15.41 11.11,16 9.5,16A6.5,6.5 0 0,1 3,9.5A6.5,6.5 0 0,1 9.5,3M9.5,5C7,5 5,7 5,9.5C5,12 7,14 9.5,14C12,14 14,12 14,9.5C14,7 12,5 9.5,5Z"/></svg>
+                </span>
+                <input type="text" id="search-input" placeholder="Bir söz, filozof veya gölge hakikat ara..." autocomplete="off">
+                <button class="clear-search" id="clear-search" style="display: none;">&times;</button>
+            </div>
+            
+            <div class="actions-wrapper">
+                <button class="action-btn random-btn" id="random-btn" title="Külliyattan Rastgele Fısılda">
+                    <span class="btn-icon">✦</span> Külliyattan Fısılda
+                </button>
+                <button class="action-btn view-btn" id="view-toggle" title="Görünümü Değiştir">
+                    <span class="btn-icon" id="view-icon">
+                        <!-- Grid Icon default -->
+                        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M4,5H10V11H4V5M14,5H20V11H14V5M4,13H10V19H4V13M14,13H20V19H14V13Z"/></svg>
+                    </span>
+                    <span id="view-text">Kitap Görünümü</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Kategori Filtreleme -->
         <nav class="categories" id="category-nav">
-            <!-- Kategoriler JS ile yüklenecek -->
+            <!-- Dinamik yüklenecek: Tümü, Modüller ve Sık Kullanılanlar ✦ -->
         </nav>
 
-        <div class="card-container" id="card-container">
-            <!-- Kartlar JS ile yüklenecek -->
+        <!-- Ana Kart Grid veya Kitap Alanı -->
+        <div class="card-container grid-mode" id="card-container">
+            <!-- Kartlar JS ile buraya eklenecektir -->
+        </div>
+        
+        <!-- Boş Durum (Empty State) -->
+        <div class="empty-state" id="empty-state" style="display: none;">
+            <div class="empty-icon">👁️‍🗨️</div>
+            <h3>Gölge Bulunamadı</h3>
+            <p>Aradığınız kriterlere uygun felsefi bir hakikat arşivde mevcut değil.</p>
         </div>
     </main>
+
+    <!-- Detaylı Okuma ve Fokus Modu Modal Penceresi -->
+    <div class="focus-modal" id="focus-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <div class="modal-body-wrapper">
+                <div class="modal-card-inner">
+                    <div class="modal-card-front">
+                        <span class="modal-category" id="modal-cat-front">Kategori</span>
+                        <blockquote class="modal-quote" id="modal-quote-text">"Alıntı"</blockquote>
+                        <cite class="modal-source" id="modal-quote-source">— Kaynak</cite>
+                        <div class="modal-tip">Karta Tıklayarak Gölge Hakikati Görün</div>
+                    </div>
+                    <div class="modal-card-back">
+                        <span class="modal-category" id="modal-cat-back">Gölge Hakikat</span>
+                        <div class="modal-shadow-truth" id="modal-shadow-text">Açıklama</div>
+                        <div class="modal-actions-panel">
+                            <button class="modal-action-btn" id="copy-quote-btn">
+                                📋 Kopyala
+                            </button>
+                            <button class="modal-action-btn" id="share-card-btn">
+                                ✦ Paylaş
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bildirim Balonu (Toast Notification) -->
+    <div class="toast" id="toast">Kopyalandı!</div>
 
     <script src="app.js"></script>
 </body>

@@ -36,3 +36,8 @@ Bu modül, Carl Jung, Sigmund Freud ve Viktor Frankl gibi derinlik psikolojisi v
 * **Kaynak:** Carl Gustav Jung
 * **Yüzeydeki Görüntü:** Yargılamak, keskin bir zekanın, ahlaki üstünlüğün ve haklı bir analizin sonucudur.
 * **Gölge Hakikat:** Yargılamak, entelektüel tembelliktir ve kişinin kendi kusurlarını başkasının üzerine yansıtarak (projection) vicdanını rahatlatma çabasıdır. Sertçe kınadığın şey, potansiyel olarak işleyebileceğin bir suçun dışavurumudur.
+
+### "Nereye gidersen git, kendinden kaçamazsın."
+* **Kaynak:** Psikanalitik Gözlem / Klasik Bilgelik
+* **Yüzeydeki Görüntü:** Coğrafi olarak çevre değiştirmenin, seyahat etmenin veya yeni insanlarla tanışmanın insanın içsel sıkıntılarını tamamen çözeceği inancı.
+* **Gölge Hakikat:** İnsanın dışsal dünyada yaşadığı tüm çatışmalar, huzursuzluklar ve kaçışlar aslında kendi içsel bölünmelerinin (bastırılmış duyguların, entegre edilmemiş gölgenin) birer yansımasıdır (projeksiyon). Coğrafi değişim sadece dekoru değiştirir; sahnelenen oyun (içsel çatışma) aynı kalır.

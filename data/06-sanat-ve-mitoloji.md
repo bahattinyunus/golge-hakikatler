@@ -16,3 +16,13 @@ Kahramanın yolculuğu, trajedi, Faustiyen pazarlıklar ve klasik mitolojinin ar
 * **Kaynak:** Yunan Mitolojisi (İkarus)
 * **Yüzeydeki Görüntü:** Sürekli yükselmenin, statü ve ihtişamın zirvesine çıkmanın nihai zafer olduğu yanılgısı.
 * **Gölge Hakikat:** Kibirle (hubris) beslenen ölçüsüz bir hırs, kişinin kendi limitlerini unutmasına neden olur. Zirve, aynı zamanda düşüşün başladığı yerdir. Yüksekliğin ihtişamı, yok oluşun yakıtıdır.
+
+### "Sanat, gerçeği görmemizi sağlayan bir yalandır."
+* **Kaynak:** Pablo Picasso
+* **Yüzeydeki Görüntü:** Sanatın gerçek dünyayı taklit eden estetik bir yalan/kurmaca olduğu fikri.
+* **Gölge Hakikat:** Maddi dünya duyularımızı körelten ve bizi uyutan bir yanılsamadır. Sanat, kurgusal bir yalan aracılığıyla zihnin savunma mekanizmalarını aşarak, insanın kendi özündeki çıplak ve gizli gerçeğe uyanmasını sağlar. Yalan, hakikatin kapısını açan anahtardır.
+
+### "Prometheus'un ateşi çalması insanlığa medeniyet getirdi."
+* **Kaynak:** Yunan Mitolojisi (Prometheus)
+* **Yüzeydeki Görüntü:** Teknolojik ilerlemenin ve bilginin insanlığı her zaman refaha, mutluluğa ve aydınlığa ulaştıracağı inancı.
+* **Gölge Hakikat:** Tanrısal gücü (ateşi) çalmak, insanın doğanın dengesini bozarak kendi felaketini hazırlamasına yol açar. Bilgi ve teknoloji (ateş) insanı özgürleştirmez; aksine onu bitmek bilmeyen arzulara, nükleer yıkımlara ve her gün karaciğerini yiyen kartallara (varoluşsal acılara ve sorumluluk zincirlerine) mahkum eder. İlerleme, kendi işkenceni yaratmaktır.
