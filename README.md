@@ -17,6 +17,8 @@ Hayat, doğrusal ve tek boyutlu bir mantıkla ilerlemez. Çoğu zaman en keskin 
 
 ## 🧠 Felsefi ve Bilimsel Araştırma Temelleri (Eserlerden Doğrudan Alıntılar)
 
+![Araştırma ve Felsefe](assets/philosophy_divider.png)
+
 Projenin felsefi altyapısı, insanlık tarihinin en güçlü diyalektik ve psikolojik teorilerine dayanmaktadır:
 
 ### 1. Carl Jung ve Gölge Entegrasyonu
@@ -47,6 +49,8 @@ Camus, hayatın nesnel bir anlamı olmadığını savunurken, bu anlamsızlığ�
 ---
 
 ## 💡 Somut Analiz Senaryoları (Yüzey vs. Gölge)
+
+![Analiz Senaryoları](assets/scenarios_divider.png)
 
 Projenin felsefesini daha net kavramak adına, günlük hayatta ve toplumsal yapılarda sıkça karşılaştığımız bazı olguların derinlemesine diyalektik analizleri şu şekildedir:
 
@@ -113,6 +117,8 @@ Gölge Hakikatler arşivi, `data/` klasörü altında 8 ana felsefi disipline ay
 
 ## 💻 Geliştirici Terminali ve CLI Kullanımı
 
+![CLI Terminali](assets/cli_divider.png)
+
 Kod yazarken felsefi bir tokat yemek veya terminallere mistik bir hava katmak isterseniz, deponun kök dizininde şu komutu çalıştırın:
 ```bash
 node shadow-truth.js
@@ -130,6 +136,8 @@ CLI aracı esnek sorgular için çeşitli argümanlar destekler:
 ---
 
 ## 🌌 Mistik Web Arayüzü (Frontend Portal)
+
+![Mistik Web Arayüzü](assets/web_portal_divider.png)
 
 Proje, Vanilla JS, CSS ve HTML5 ile geliştirilmiş, "Deep Space Glassmorphism" estetiğine sahip bir arayüze sahiptir.
 
