@@ -26,3 +26,13 @@ Varoluş sancısı, absürdizm, özgürlüğün getirdiği ağır sorumluluk yü
 * **Kaynak:** Friedrich Nietzsche
 * **Yüzeydeki Görüntü:** Düzenli, pürüzsüz ve çatışmasız bir zihin yapısının üretkenlik ve başarı için en ideal ortam olduğu fikri.
 * **Gölge Hakikat:** Gerçek yaratıcılık, deha ve aşım; düzenli ve steril alanlardan değil, kişinin kendi içindeki çelişkilerle, karanlıkla ve kaosla (gölge) yüzleşip onu dönüştürmesinden doğar. Uyum, vasatlığın; kaos ise yaratımın beşiğidir.
+
+### "Cehennem ötekilerdir."
+* **Kaynak:** Jean-Paul Sartre
+* **Yüzeydeki Görüntü:** Başka insanların kötü, çekilmez ve düşmanca olduğu için hayatımızı cehenneme çevirdiği algısı.
+* **Gölge Hakikat:** Kendi hakkımızdaki tüm yargıları, değerimizi ve kimliğimizi başkalarının gözlerindeki yansımalara göre belirleriz. Kendimizi başkalarının onayına ve bakışlarına hapsetmek, kendi özgür irademizi feda ederek başkalarının zihnindeki bir tutsağa dönüşmenin varoluşsal cehennemidir.
+
+### "Mutlu bir Sisifos hayal etmek gerekir."
+* **Kaynak:** Albert Camus
+* **Yüzeydeki Görüntü:** Sonsuza kadar bir kayayı dağın tepesine yuvarlayıp aşağı düşüşünü izleme cezasının mutlak bir işkence ve acı kaynağı olması.
+* **Gölge Hakikat:** Rutinin ve anlamsızlığın içinde eylemenin kendisine odaklanmak, kaderi kabullenip onu kendi iradesiyle taşımak insanı özgürleştirir. Kaya Sisifos'a aittir; mücadele etmek, insanın içini doldurmaya yeterlidir. Başkaldırı, kaderin üzerindedir.

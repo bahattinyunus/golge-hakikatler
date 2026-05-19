@@ -41,3 +41,13 @@ Bu modül, Carl Jung, Sigmund Freud ve Viktor Frankl gibi derinlik psikolojisi v
 * **Kaynak:** Psikanalitik Gözlem / Klasik Bilgelik
 * **Yüzeydeki Görüntü:** Coğrafi olarak çevre değiştirmenin, seyahat etmenin veya yeni insanlarla tanışmanın insanın içsel sıkıntılarını tamamen çözeceği inancı.
 * **Gölge Hakikat:** İnsanın dışsal dünyada yaşadığı tüm çatışmalar, huzursuzluklar ve kaçışlar aslında kendi içsel bölünmelerinin (bastırılmış duyguların, entegre edilmemiş gölgenin) birer yansımasıdır (projeksiyon). Coğrafi değişim sadece dekoru değiştirir; sahnelenen oyun (içsel çatışma) aynı kalır.
+
+### "Nefret, aslında sevdiğimiz bir şeye duyduğumuz engellenmiş hayranlıktır."
+* **Kaynak:** Sigmund Freud
+* **Yüzeydeki Görüntü:** Nefretin sevginin tam zıddı olan saf, bağımsız ve yıkıcı bir duygu olması.
+* **Gölge Hakikat:** Nefret, kişinin kendisine ait hissetmek istediği ama ulaşamadığı veya yansıtma yoluyla kendisinde reddettiği bir özelliğin, karşı tarafta bulunmasıyla tetiklenen bir savunmadır. İnsan, tamamen yabancı olduğu bir şeye nefret beslemez; nefret, bloke edilmiş yoğun bir bağlılığın çarpıtılmış halidir.
+
+### "Duygusal olarak tetiklendiğiniz her an, geçmişinizden çözülmemiş bir hayaletle konuşuyorsunuzdur."
+* **Kaynak:** Carl Gustav Jung
+* **Yüzeydeki Görüntü:** Yaşanılan ani öfke ve kırgınlıkların sadece karşınızdaki kişinin o anki kaba ve haksız davranışı nedeniyle ortaya çıkması.
+* **Gölge Hakikat:** Dışsal tetikleyiciler, aslında zihnimizin derinliklerinde bastırılmış olan eski travmatik anıları ve yaraları (kompleksleri) harekete geçirir. Verdiğimiz aşırı tepkiler, şimdiki zamandaki muhatabımıza değil, geçmişteki bitmemiş hesaplarımıza yöneliktir.

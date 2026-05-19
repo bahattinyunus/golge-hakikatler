@@ -54,6 +54,18 @@
           "source": "Psikanalitik Gözlem / Klasik Bilgelik",
           "surface": "Coğrafi olarak çevre değiştirmenin, seyahat etmenin veya yeni insanlarla tanışmanın insanın içsel sıkıntılarını tamamen çözeceği inancı.",
           "shadowTruth": "İnsanın dışsal dünyada yaşadığı tüm çatışmalar, huzursuzluklar ve kaçışlar aslında kendi içsel bölünmelerinin (bastırılmış duyguların, entegre edilmemiş gölgenin) birer yansımasıdır (projeksiyon). Coğrafi değişim sadece dekoru değiştirir; sahnelenen oyun (içsel çatışma) aynı kalır."
+        },
+        {
+          "quote": "Nefret, aslında sevdiğimiz bir şeye duyduğumuz engellenmiş hayranlıktır.",
+          "source": "Sigmund Freud",
+          "surface": "Nefretin sevginin tam zıddı olan saf, bağımsız ve yıkıcı bir duygu olması.",
+          "shadowTruth": "Nefret, kişinin kendisine ait hissetmek istediği ama ulaşamadığı veya yansıtma yoluyla kendisinde reddettiği bir özelliğin, karşı tarafta bulunmasıyla tetiklenen bir savunmadır. İnsan, tamamen yabancı olduğu bir şeye nefret beslemez; nefret, bloke edilmiş yoğun bir bağlılığın çarpıtılmış halidir."
+        },
+        {
+          "quote": "Duygusal olarak tetiklendiğiniz her an, geçmişinizden çözülmemiş bir hayaletle konuşuyorsunuzdur.",
+          "source": "Carl Gustav Jung",
+          "surface": "Yaşanılan ani öfke ve kırgınlıkların sadece karşınızdaki kişinin o anki kaba ve haksız davranışı nedeniyle ortaya çıkması.",
+          "shadowTruth": "Dışsal tetikleyiciler, aslında zihnimizin derinliklerinde bastırılmış olan eski travmatik anıları ve yaraları (kompleksleri) harekete geçirir. Verdiğimiz aşırı tepkiler, şimdiki zamandaki muhatabımıza değil, geçmişteki bitmemiş hesaplarımıza yöneliktir."
         }
       ]
     },
@@ -78,7 +90,7 @@
           "quote": "Rüzgar mumu söndürür, ateşi ise körükler.",
           "source": "Nassim Nicholas Taleb (Antikırılganlık)",
           "surface": "Kaosun, belirsizliğin ve şokların her sistemi yıkacağı yanılgısı.",
-          "shadowTruth": "Kırılgan sistemler stresten zarar görürken, \"antikırılgan\" sistemler stresten ve kaostan beslenerek büyür. Zorluklardan kaçınmak kişiyi zayıflatır; belirsizliği kucaklamak ise potansiyeli maksimize eder. Siz mum olmak yerine ateş olmalısınız."
+          "shadowTruth": "Kırılgan sistemler stresten zarar görürken, \"antikırılgan\" sistemler stresten ve kaostan beslenerek büyür. Zorluklardan kaçınmak kişiyi zayıflatır; belirsizliği kucaklamak ise potansiyeli maksimize eder. Siz mum olmak yerine ateşi besleyen rüzgarı kucaklamalısınız."
         },
         {
           "quote": "Daha fazla acı çekmekten korkan kişi, zaten korktuğu için acı çekiyordur.",
@@ -90,161 +102,203 @@
           "quote": "Sadece her şeyini kaybettikten sonra, her şeyi yapmakta özgür olursun.",
           "source": "Chuck Palahniuk (Fight Club) / Stoa Uzantısı",
           "surface": "Statü, mal mülk veya insanların onayını kaybetmenin insanın başına gelebilecek en büyük felaket olması durumu.",
-          "shadowTruth": "Sahip olduğun şeyler (ve onları kaybetme korkusu) zamanla eylemlerine ve sana sahip olur. Tüm bu toplumsal ve maddi bağlılıkların yok olması, egonun zincirlerinin kırıldığı ve tam bağımsızlığın başladığı mutlak özgürlük anıdır."
+          "shadowTruth": "Sahip olduğun şeyler (ve onları kaybetme korkusu) zamanla eylemlerine ve sana sahip olur. Tüm bu toplumsal ve maddi bağlılıklerin yok olması, egonun zincirlerinin kırıldığı ve tam bağımsızlığın başladığı mutlak özgürlük anıdır."
         },
         {
           "quote": "Zenginlik, çok şeye sahip olmak değil, az şeye ihtiyaç duymaktır.",
           "source": "Epiktetos / Seneca",
           "surface": "Zenginliğin, banka hesabındaki parayla veya dışsal varlıkların birikimiyle ölçülmesi.",
           "shadowTruth": "Sonsuz bir arzu döngüsü içinde, ne kadar elde edersen et hissedeceğin tek şey \"yoksunluk\" olacaktır. Zenginlik, dışsal bir birikim değil, içsel bir tatmin eşiğidir. En büyük fakirlik, ihtirasların esiri olmaktır."
+        },
+        {
+          "quote": "Her şeyin geçici olduğunu hatırlamak, insanı çaresizliğe değil, eylemin değerine ulaştırır.",
+          "source": "Marcus Aurelius (Memento Mori)",
+          "surface": "Ölümün ve geçiciliğin insanı depresyona, anlamsızlığa ve nihilist bir pasifliğe sürükleyeceği korkusu.",
+          "shadowTruth": "Hayatın ve statünün geçiciliği, egonun şişinmesini ve kaygılarını önemsizleştirir. Bu farkındalık, insanı geçmişin pişmanlıklarından ve geleceğin endişelerinden arındırarak şimdiki anın tek gerçeklik olduğunu ve eyleme geçmenin aciliyetini gösterir."
+        },
+        {
+          "quote": "Kaybedecek hiçbir şeyi kalmamış gibi yaşa; ancak her şeye sahipmiş gibi cömert ol.",
+          "source": "Seneca",
+          "surface": "Maddi ve manevi her şeyden elini eteğini çekerek tamamen pasif ve yoksul bir hayata razı olmak.",
+          "shadowTruth": "Gerçek zenginlik, varlığa sahip olmak ama ona bağımlı olmamaktır. Eşyaya veya insanlara tutunmayan kişi, onların kaybıyla yıkılmaz (antikırılganlık); aynı zamanda kaybetme korkusu olmadığı için elindekileri cömertçe paylaşabilir."
         }
       ]
     },
     {
       "id": "03",
       "name": "Doğu Felsefesi ve Tasavvuf",
-      "description": "Taoizm (Yin-Yang), Zen Budizmi ve Anadolu Tasavvufu. Zıtların birliği ve hiçlik üzerinden varoluş.",
+      "description": "Zıtlıkların birliği (Yin-Yang), eylemsizlik ilkesi (Wu-Wei) ve tasavvuftaki hiçlik/yokluk potansiyeli.",
       "quotes": [
         {
-          "quote": "Yara, ışığın içine girdiği yerdir.",
-          "source": "Mevlânâ Celâleddîn-i Rûmî",
-          "surface": "Hasar alma, acı çekme, bütünlüğün bozulması.",
-          "shadowTruth": "Kusursuz ve kapalı bir sistem dışarıdan yeni bir şey alamaz. Kırılganlık ve kriz anları, insanın katılaşmış inançlarının yıkıldığı ve yeni bir bilincin içeri sızabilmesi için gereken tek açıklıktır."
-        },
-        {
-          "quote": "Sana kapanan kapı, aslında yanlış yolda olduğunu gösteren bir işarettir.",
-          "source": "Tasavvuf ve Doğu Felsefesi",
-          "surface": "Hedeflere ulaşılamaması, reddedilme, başarısızlık.",
-          "shadowTruth": "Evren veya sistem, enerjini gerçek potansiyelini gerçekleştiremeyeceğin, sana ait olmayan bir yolda harcamanı engeller. Kayıp, sahte bir aidiyetten kurtuluştur."
-        },
-        {
-          "quote": "En büyük yararı sağlayan şey eylemsizliktir.",
-          "source": "Laozi (Wu-Wei prensibi)",
-          "surface": "Pasiflik, tembellik ve hayata müdahale etmemenin başarısızlık getireceği algısı.",
-          "shadowTruth": "Sürekli müdahale etmek, evrenin doğal akışını (Tao) bozar. \"Eylemsizlik eylemi\" (Wu-Wei), doğru zamanda, minimum çabayla doğanın gücünü arkasına alarak hareket etmektir. Zorlamamak, zayıflık değil, sistemin kendi momentumunu kullanma bilgeliğidir."
-        },
-        {
-          "quote": "Suyu bulandırmak için çabalama, sadece bekle; kendi kendine durulacaktır.",
-          "source": "Laozi / Zen Budizmi",
-          "surface": "Bir krizi veya sorunu çözmek için sürekli, telaşlı ve agresif bir şekilde eyleme geçmek gerektiği yanılgısı.",
-          "shadowTruth": "Zihinsel veya duygusal krizlerde, \"düzeltme\" çabası ve panik hali çoğu zaman karmaşayı daha da artırır. Olayları ve hisleri doğal seyrine bırakmak, sistemin kendi dengesini bulmasını sağlayan en etkili onarım stratejisidir."
-        },
-        {
-          "quote": "Boş bir kase, ancak boş olduğu için işe yarar.",
+          "quote": "Kırılgan olan serttir; bükülen ise her rüzgardan sağ çıkar.",
           "source": "Laozi (Tao Te Ching)",
-          "surface": "Boşluk kavramının eksiklik, faydasızlık ve bir yoksunluk hali olarak algılanması.",
-          "shadowTruth": "Bir nesnenin veya zihnin potansiyeli, doluluğunda değil içindeki boşluktadır. \"Her şeyi biliyorum\" diyen dolu bir zihin yeni bir şey öğrenemez; ancak \"hiçlik\" ve alçakgönüllülük, yepyeni olasılıkların doğabileceği yegane yaratıcı alandır."
+          "surface": "Gücün, sertlik, katılık, kırılmazlık ve dik duruşla eşdeğer olduğu algısı.",
+          "shadowTruth": "Katılık ve sertlik, kırılmanın habercisidir. Yumuşaklık ve esneklik (su gibi olmak) ise darbeyi emerek hayatta kalmayı sağlar. Esnek olabilmek, zayıflık değil, en üst düzey adaptif güçtür."
         },
         {
-          "quote": "En yüksek kule, en derin temele ihtiyaç duyar.",
-          "source": "Taoizm / Tasavvuf İrfanı",
-          "surface": "Başarının, yükselişin sadece yukarı doğru bir tırmanış olduğu ve gökyüzüne ulaşmanın tek hedef olduğu algısı.",
-          "shadowTruth": "Ruhsal ve dünyevi büyüme, yüzeyin altında derinleşen bir köklenme (acı, sabır, yüzleşme) gerektirir. Kendi karanlığına ve derinliğine inemeyen, ulaştığı yüksekliğin sarhoşluğunda en hafif rüzgarda devrilmeye mahkumdur. Yükselmek, aslında aşağıya doğru büyümektir."
+          "quote": "Yara, ışığın içeri girdiği yerdir.",
+          "source": "Mevlânâ Celâleddîn-i Rûmî",
+          "surface": "Alınan psikolojik veya fiziksel darbelerin sadece zarar verici olduğu, bizi yıprattığı fikri.",
+          "shadowTruth": "İnsanın savunma mekanizmaları ve egosu, ancak bir yara aldığında (kırıldığında) yeni arayışlara girer. Acı, zihnin katı kalıplarını yıkarak hakikate uyanma fırsatı sunar. Kırılma, dönüşümün kapısıdır."
+        },
+        {
+          "quote": "Hiçbir şey yapmamak (Wu-Wei), her şeyin yapılmasını sağlar.",
+          "source": "Taoizm",
+          "surface": "Tembellik, pasiflik, hayata karşı duyarsız ve eylemsiz kalmak.",
+          "shadowTruth": "Doğal akışa karşı zorlamayı (reaktansı) durdurmak, olayların kendi dengesini bulmasına izin vermektir. Aşırı müdahale, düğümü daha da sıkar; akışa teslimiyet ise direnci kırar ve en az çaba ile en büyük sonucu üretir."
+        },
+        {
+          "quote": "Mademki hiçsin, neden bu telaş?",
+          "source": "Ömer Hayyam / Tasavvuf İrfanı",
+          "surface": "İnsanın evrende anlamsız ve değersiz bir toz bulutu olduğunu vurgulayarak ümitsizliğe yönlendirmesi.",
+          "shadowTruth": "Toplumun üzerimize yüklediği beklentilerin, hırsların ve rollerin aslında kozmik ölçekte hiçbir önemi yoktur. Hiçliğin idraki, insanı egonun yarattığı ağır beklenti zincirlerinden kurtararak hafifletir ve şimdiki zamanda saf bir huzura ulaştırır."
+        },
+        {
+          "quote": "Hakikat, kelimelerin arkasındaki sessizlikte gizlidir.",
+          "source": "Zen Budizmi",
+          "surface": "Daha fazla kitap okuyarak, felsefe tartışarak ve kelimeler üreterek bilgiye ulaşma arzusu.",
+          "shadowTruth": "Kelimeler ve kavramlar, gerçeği sadece temsil eder; onu sınırlayarak böler. Gerçeği doğrudan kavramanın yolu, zihinsel gürültüyü (düşünceleri) susturmak ve kavramların ötesindeki saf deneyimle (sessizlikle) temas kurmaktır."
+        },
+        {
+          "quote": "Kapı boş olduğu için kapıdır, bardak boş olduğu için su tutar.",
+          "source": "Laozi (Tao Te Ching)",
+          "surface": "Varlığın ve doluluğun her zaman faydalı, yokluğun ve boşluğun ise işlevsiz olduğu yanılgısı.",
+          "shadowTruth": "Herhangi bir aracın işlevselliği, onun dolu kısımlarından değil, boş (hiçlik/yokluk) kısımlarından kaynaklanır. Tasavvuftaki \"Hiçlik\" mertebesi de böyledir; içindeki egosal doluluğu boşaltan insan, ilahi ve evrensel bilgiyle dolmak için hazır bir kap haline gelir."
+        },
+        {
+          "quote": "Kendini arayan, kendini kaybetmelidir.",
+          "source": "Anadolu Tasavvuf İrfanı (Fena Makamı)",
+          "surface": "Kendini bulmanın, egoyu ve kimliği daha da güçlendirmekle mümkün olduğu yanılgısı.",
+          "shadowTruth": "Gerçek benlik, toplumsal statü, roller, etiketler ve egosal arzuların (nefsin) yok edilmesiyle (Fena) ortaya çıkar. Kendini tamamen unutan ve sıfırlayan kişi, bütüne ulaşarak gerçek varoluşunu (Beka) bulur."
+        },
+        {
+          "quote": "Zıtlıklar olmadan, varlık görünmez olur.",
+          "source": "Taoizm (Yin-Yang Felsefesi)",
+          "surface": "Kötülüğün, karanlığın veya acının dünyadan tamamen silinmesi durumunda kusursuz bir cennetin kurulabileceği inancı.",
+          "shadowTruth": "İyilik ancak kötülükle; ışık ancak karanlıkla tanımlanabilir. Evrendeki diyalektik denge, zıtlıkların sürekli bir dansından ibarettir. Bir kutbu yok etmeye çalışmak, diğer kutbun da anlamını ve varlığını ortadan kaldırır."
         }
       ]
     },
     {
       "id": "04",
       "name": "Sosyoloji ve Modern Krizler",
-      "description": "Friedrich Nietzsche, Jean Baudrillard ve diyalektik tarih felsefesi. Toplumsal çöküşlerin ve hiper-gerçekliğin yarattığı paradokslar.",
+      "description": "Nietzsche'nin sürü ahlakı, Schopenhauer'in istem teorisi ve Huxley/Orwell'in toplumsal analizleri.",
       "quotes": [
         {
-          "quote": "Uçurumun içine uzun süre bakarsan, uçurum da senin içine bakar.",
+          "quote": "Kendi değerlerini yaratamayanlar, başkalarının ahlakına sığınırlar.",
           "source": "Friedrich Nietzsche",
-          "surface": "Kötülükle çok fazla ilgilenmenin insanı karamsarlığa iteceği uyarısı.",
-          "shadowTruth": "İnsan savaştığı şeye dönüşür. Karanlığı yenmek için karanlığın kurallarını benimseyen kişi, o karanlığın yeni taşıyıcısı olur. Kötülükle mücadele, çoğu zaman gizli bir asimilasyondur."
+          "surface": "Toplumun genel geçer kurallarına ve ahlak yapısına uymanın en erdemli ve güvenli yaşam yolu olduğu inancı.",
+          "shadowTruth": "Çoğunluğun ahlakı (Sürü Ahlakı), bireyin kendi potansiyelini gerçekleştirmesini engelleyen bir prangadır. İnsan, kendi sorumluluğunu almaktan korktuğu için sürünün kurallarına sığınır ve bu teslimiyeti \"erdem\" olarak adlandırır."
         },
         {
-          "quote": "Aşırı tevazu, kibrin en sinsi halidir.",
-          "source": "Baruch Spinoza / Arthur Schopenhauer",
-          "surface": "Bir insanın başarılarını sürekli küçümsemesi, alçakgönüllü görünmesi.",
-          "shadowTruth": "Kişi kendini diğerlerinden o kadar üstün görmektedir ki, onlarla rekabet etmeye bile tenezzül etmez. Bu, egonun görünmez bir kalkan arkasında daha da şişirilmesidir."
+          "quote": "Mutluluk vaadi, modern sistemin en büyük uyuşturucusudur.",
+          "source": "Aldous Huxley (Cesur Yeni Dünya) / Sosyolojik Analiz",
+          "surface": "Sistemlerin ve devletlerin halkın mutluluğu ve refahı için çalıştığı anlatısı.",
+          "shadowTruth": "Mutluluk, bireyi uyuşturarak sorgulama ve başkaldırı yetisini elinden almak için bir illüzyon olarak sunulur. Sürekli eğlenen, haz alan ve \"mutlu\" olan tüketici, sisteme en az sorun çıkaran itaatkar köledir."
         },
         {
-          "quote": "Zor zamanlar güçlü insanlar yaratır. Güçlü insanlar iyi zamanlar yaratır...",
-          "source": "G. Michael Hopf",
-          "surface": "Tarihin anlamsız bir refah ve kriz döngüsü olması.",
-          "shadowTruth": "Refah, hayatta kalma yetilerini köreltip zayıflık yaratırken; kriz insanın potansiyelini maksimuma çıkaran yegane baskı ortamıdır. Yıkım, dirilişin zorunlu ön koşuludur. Toplumsal rahatlık, yapısal bir çürümenin maskesidir."
+          "quote": "İstemek, her zaman bir yoksunluk ve acı çekmektir.",
+          "source": "Arthur Schopenhauer (İrade ve Tasarım Olarak Dünya)",
+          "surface": "Yeni hedeflere sahip olmanın, sürekli istemenin ve arzular peşinde koşmanın hayatı anlamlandıran pozitif yakıtlar olması.",
+          "shadowTruth": "İstek, bir eksikliğin göstergesidir ve doyurulana kadar acı verir. İstek doyurulduğunda ise yerini geçici bir tatmine ve ardından büyük bir sıkıntıya (can sıkıntısı/bıkkınlık) bırakır. Yaşam, bu iki kutup arasında sallanan acı verici bir sarkaçtır."
         },
         {
-          "quote": "Eğer herkes aynı şekilde düşünüyorsa, kimse yeterince düşünmüyordur.",
-          "source": "George S. Patton",
-          "surface": "Toplumsal uyum, harmoni ve fikir birliğinin her zaman doğruyu işaret ettiği inancı.",
-          "shadowTruth": "Toplumsal konsensüs, genellikle entelektüel tembelliğin ve sürü psikolojisinin sonucudur. Çatışmasız uyum ortamları, gerçeği arama cesaretini değil; dışlanma korkusunu ve düşünsel uyuşukluğu yansıtır."
+          "quote": "Bilgi bombardımanı, cehaletin en modern maskesidir.",
+          "source": "Sosyolojik Gözlem / Post-Modernizm",
+          "surface": "İnternet ve sosyal medya sayesinde bilgiye erişimin kolaylaşmasının, toplumu daha aydın ve bilgili kıldığı inancı.",
+          "shadowTruth": "Aşırı enformasyon akışı, analiz etme ve odaklanma yeteneğini yok eder. İnsanlar her konuda fikir sahibi olan ama hiçbir konuda derinleşemeyen yüzeysel tüketicilere dönüşür. Gürültü, gerçeği sansürlemek için kullanılan en modern sansür metodudur."
         },
         {
-          "quote": "Özgürlüğün en büyük düşmanı baskı değil, mutlu köleliktir.",
-          "source": "Aldous Huxley (Cesur Yeni Dünya bağlamı)",
-          "surface": "Diktatörlüğün ve sistemin insanları sadece zincirleyerek, şiddet ve korku yoluyla itaat ettireceği düşüncesi.",
-          "shadowTruth": "Modern tahakküm, acı vererek değil; insanları ucuz eğlenceye, konfora, uyuşturucu niteliğindeki dopamin kaynaklarına boğarak gerçekleştirilir. İnsanlar \"zindanlarını sever\" hale geldiklerinde isyan etme potansiyelleri tamamen yok olur. Gerçek esaret, kişinin özgür olduğuna inandığı illüzyonun içindedir."
+          "quote": "Sürü, çobanı takip eder; ancak onun eninde sonunda kesimhaneye gideceğini bilmez.",
+          "source": "Friedrich Nietzsche / Klasik Sosyoloji",
+          "surface": "Büyük kitlelerin ve çoğunlukların ortak kararlarının her zaman doğru, meşru ve güvenli olduğu algısı.",
+          "shadowTruth": "Çoğunluğun uzlaştığı fikirler gerçeğin değil, manipülasyonun ve konfor arayışının birer çıktısıdır. Bireysel aklını çoğunluğun iradesine teslim eden kişi, kendi özgürlüğünü ve kaderini yok eder."
         },
         {
-          "quote": "Bilginin çokluğu, bilgeliğin ölümüdür.",
-          "source": "T.S. Eliot (İlhamla) / Modern Sosyolojik Gözlem",
-          "surface": "Ne kadar çok veriye ve habere ulaşırsak, o kadar aydınlanacağımız yanılgısı (Bilgi Çağı illüzyonu).",
-          "shadowTruth": "Aşırı enformasyon bombardımanı ve sürekli uyarım, insanın derin düşünme (tefekkür) kapasitesini felç eder. Anlam, verinin gürültüsünde değil; sessizlikte, seçici bir cehalette ve derinlemesine odaklanmada bulunur. Çok fazla veri, gerçeği gizlemenin en modern yoludur."
+          "quote": "Hiç kimse, özgür olduğuna inanan köleler kadar umutsuzca köleleştirilemez.",
+          "source": "Johann Wolfgang von Goethe",
+          "surface": "Modern dünyada fiziksel zincirlerin olmamasının, insanın tamamen özgür ve bağımsız olduğunun kanıtı olması.",
+          "shadowTruth": "Gerçek kölelik, zincirlerin zihne kazınması ve kölenin kendi sömürüsünü \"özgür seçim\" olarak adlandırmasıyla kurulur. Tüketim, kariyer hırsları ve dijital illüzyonlar içinde kaybolan insan, kendi kafesini kendisi inşa eder."
+        },
+        {
+          "quote": "Modern insan, satın aldığı şeylerin kendisini tamamlayacağına inanarak aslında kendi boşluğunu satın alır.",
+          "source": "Jean Baudrillard (Tüketim Toplumu)",
+          "surface": "Tüketimin, ihtiyaçlarımızı gidererek bizi daha mutlu ve tatmin olmuş bireyler yapacağı inancı.",
+          "shadowTruth": "Tüketim kültürü, insanı sürekli bir eksiklik ve tatminsizlik hissiyle besler. Satın alınan her nesne, varoluşsal boşluğumuzu kapatmak yerine o boşluğun simgesel birer anıtı haline gelir; insan nesneleştikçe kendi özüne yabancılaşır."
+        },
+        {
+          "quote": "Hiçbir şey yapmamak, modern sistemde yapılabilecek en radikal eylemdir.",
+          "source": "Byung-Chul Han (Yorgunluk Toplumu)",
+          "surface": "Sürekli meşgul olmanın, üretmenin ve aktif kalmanın bireysel başarı ve özgürlük olduğu illüzyonu.",
+          "shadowTruth": "Modern kapitalizm, baskıyı dışarıdan kurmak yerine bireyi \"kendini gerçekleştirme\" yalanıyla kendi kendisinin kölesi (performans öznesi) haline verir. Eylemsizlik, yavaşlama ve sistemin hızından çıkma cesareti, modern köleliğe karşı en güçlü direniştir."
         }
       ]
     },
     {
       "id": "05",
       "name": "Halk İrfanı ve Atasözleri",
-      "description": "Kolektif bilinçdışının nesilden nesile aktardığı pratik ve paradoksal tecrübeler.",
+      "description": "Kolektif bilinçdışının nesilden nesile aktardığı pratik ve paradoksal tecrübeler, deyimler ve halk bilgelikleri.",
       "quotes": [
         {
-          "quote": "Kötü komşu, insanı mal sahibi yapar.",
+          "quote": "İyilik yap denize at, balık bilmezse Halik bilir.",
+          "source": "Anonim Halk Deyişi",
+          "surface": "İyilik yaparken karşılık beklemeden tamamen fedakarca davranmanın ahlaki yüceliği.",
+          "shadowTruth": "Beklentiyle yapılan iyilik, borçlandırma ve tahakküm aracıdır; bu da hayal kırıklığı (nankörlükle karşılaşma) üretir. İyilikten beklentiyi (balığın bilmesini) kesmek, egoyu devreden çıkararak kişiyi eylemin sonucunun getireceği hayal kırıklıklarından korur."
+        },
+        {
+          "quote": "Akıllı köprü arayana dek, deli suyu geçer.",
           "source": "Türk Atasözü",
-          "surface": "Çevresel rahatsızlık, huzursuzluk, bitmek bilmeyen çekişmeler.",
-          "shadowTruth": "Dış faktörlerin yarattığı aşırı konforsuzluk, insanı kendi otonomisine ulaşması için gereken radikal adımları atmaya mecbur bırakır. Çekilen eziyet, aslında bağımsızlığın yakıtıdır."
+          "surface": "Tedbirsiz ve düşüncesiz hareket etmenin çılgınlık veya aptallık olduğu algısı.",
+          "shadowTruth": "Aşırı analiz (analiz felci) ve sürekli hazırlık yapma isteği, eyleme geçmeyi engelleyen bir korku örtüsüdür. Hata yapmayı göze alan \"deli\" (cesur), kusursuz planı bekleyen \"akıllı\"dan her zaman daha hızlı yol alır."
         },
         {
-          "quote": "Gecenin en karanlık anı, şafağa en yakın olduğu andır.",
-          "source": "Evrensel Atasözü",
-          "surface": "Umutsuzluğun ve karanlığın en uç noktası.",
-          "shadowTruth": "Krizin dayanılmaz boyutlara ulaşması, mevcut bozuk sistemin artık çökme noktasına geldiğinin (ve yenisinin doğmak üzere olduğunun) göstergesidir. Zirve yapan acı, aslında iyileşmenin başlayacağı kritik eşiktir."
+          "quote": "Köprüyü geçene kadar ayıya dayı de.",
+          "source": "Pragmatik Atasözü",
+          "surface": "İkiyüzlülük, omurgasızlık ve ahlaki değerlerden ödün vererek fırsatçılık yapmak.",
+          "shadowTruth": "Güç dengelerinin eşit olmadığı durumlarda, doğrudan ve körlemesine direnç göstermek yıkım getirir. Stratejik esneklik, hedefe ulaşmak için egoyu geçici olarak susturma becerisidir; bu ikiyüzlülük değil, hayatta kalma sanatıdır."
         },
         {
-          "quote": "Ağaç ne kadar yüksekse, kökleri de o kadar derin karanlığa uzanır.",
-          "source": "Genel İrfan",
-          "surface": "Bir ağacın heybeti ve başarısı.",
-          "shadowTruth": "Yüksek bir spiritüel veya dünyevi başarıya (aydınlığa) ulaşmak için, kişinin kendi acılarıyla, zorluklarıyla ve köklerindeki bilinçdışı karanlıkla o denli derinlemesine yüzleşmiş olması gerekir. Işığın gücü, karanlığa inebilme kapasitesiyle ölçülür."
+          "quote": "Çok laf yalansız, çok para haramsız olmaz.",
+          "source": "Geleneksel Atasözü",
+          "surface": "Zenginlerin tamamının hırsız, çok konuşanların ise mutlaka yalancı olduğu ahlakçı yargı.",
+          "shadowTruth": "Sistematik olarak aşırı biriken her kaynak (kelime veya para), doğanın dengesizliğini ve entropiyi artırır. Çok konuşmak anlamı sulandırır; aşırı para biriktirmek ise sömürü mekanizmalarına dahil olmayı gerektirir. Aşırılık, doğası gereği yanılsama üretir."
         },
         {
-          "quote": "Gül dikensiz olmaz.",
-          "source": "Genel Atasözü",
-          "surface": "Dünyadaki güzelliklerin içinde ufak tefek kusurlar veya can sıkıcı detaylar da bulunur.",
-          "shadowTruth": "Bir şeyin değeri, onu koruyan ve elde etmesini zorlaştıran acıyla (dikenle) doğrudan orantılıdır. Diken, sıradanlığa karşı güzelliğin doğuştan gelen savunma mekanizmasıdır; o acı bedelini ödemeyi göze almayan, gerçek değere ulaşamaz."
+          "quote": "Gözden ırak olan, gönülden de ırak olur.",
+          "source": "Anonim",
+          "surface": "Fiziksel mesafelerin sevgiyi, dostluğu ve bağlılığı kaçınılmaz olarak zayıflatacağı inancı.",
+          "shadowTruth": "İnsan ilişkileri büyük oranda karşılıklı yansıtmalar ve anlık ihtiyaç giderme döngüleri üzerine kuruludur. Fiziksel yakınlık bittiğinde, zihin karşı tarafa kendi arzularını yansıtamaz hale gelir ve bağ zayıflar. Sevgi, sandığımız kadar soyut ve aşkın değil; somut temasın ve alışkanlığın bir ürünüdür."
         },
         {
-          "quote": "Düşenin dostu olmaz.",
+          "quote": "Doğru söyleyeni dokuz köyden kovarlar.",
           "source": "Türk Atasözü",
-          "surface": "İnsanların vefasız olması ve gücünü kaybeden birini hızla terk edip yalnız bırakması.",
-          "shadowTruth": "Kriz ve çöküş anındaki \"terk ediliş\", aslında bireyin yapay ilişkilerden ve sahte destek ağlarından (illüzyonlardan) arınarak kendi saf öz gücüyle tanışması için gereken yegane yalıtımdır. Bu yalnızlık, iyileşme ve hakikati görme fırsatıdır."
+          "surface": "Toplumun dürüst insanları sevmediği ve adaletsiz bir yapıya sahip olduğu şikayeti.",
+          "shadowTruth": "Toplumlar gerçekler üzerine değil, ortak yanılsamalar, mitler ve konforlu yalanlar üzerine kuruludur. Birinin çıplak gerçeği söylemesi, toplumsal dokuyu ve egonun savunma mekanizmalarını tehdit eder. Kovulmak, sistemin kendisini koruma refleksidir."
         },
         {
-          "quote": "Zahmetsiz rahmet olmaz.",
+          "quote": "Besle kargayı oysun gözünü.",
           "source": "Türk Atasözü",
-          "surface": "Güzelliklere ve ödüle ulaşmak için fiziksel veya zihinsel olarak yorulmak gerektiği kuralı.",
-          "shadowTruth": "Rahmet (ödül), varoluşun stres testini geçmenin bir sonucudur. Zahmet çekmeden elde edilen her şey (kısa yoldan zenginlik, şans) kişinin psikolojik omurgasını zayıflatır ve zamanla o ödülü taşıyamaz hale gelip çökmesine neden olur. Bedeli ödenmemiş başarı, gizli bir cezadır."
+          "surface": "Yapılan iyiliklerin ve beslenen nankör insanların eninde sonunda size zarar vereceği uyarısı.",
+          "shadowTruth": "Hak etmeyen birine aşırı ve dengesiz iyilik yapmak, o kişide eziklik ve borçluluk duygusu yaratır. Ego, borçlu olduğu kişiyi üstün görerek ezilir ve bu psikolojik eziklikten kurtulmak için eninde sonunda o iyilik sahibine saldırarak (nankörlük yaparak) dengeyi kurmaya çalışır."
+        },
+        {
+          "quote": "Fazla mal göz çıkarmaz.",
+          "source": "Paradoksal Atasözü Analizi",
+          "surface": "Maddi birikimleri ve kaynakları sürekli artırmanın her zaman güvenli ve faydalı olacağı inancı.",
+          "shadowTruth": "Fazla birikim ve ihtiyaç fazlası her kaynak, beraberinde onun korunması, yönetilmesi ve kaybedilme korkusu gibi ağır zihinsel yükler (entropi) getirir. Aşırı mülkiyet, insanı koruma kölesi haline getirerek hayat enerjisini sömürür."
         }
       ]
     },
     {
       "id": "06",
       "name": "Sanat ve Mitoloji",
-      "description": "Kahramanın yolculuğu, trajedi, Faustiyen pazarlıklar ve klasik mitolojinin arketipleri üzerinden insan doğasının diyalektik analizleri.",
+      "description": "Mitolojik arketipler (Oidipus, Faust, İkarus, Prometheus) ve sanatın kurmaca yapısı üzerinden insan doğasının diyalektik sınırları.",
       "quotes": [
         {
-          "quote": "Kaderden kaçmak için attığın her adım, seni o kadere biraz daha yaklaştırır.",
-          "source": "Sofokles (Kral Oidipus) / Antik Yunan Trajedisi",
-          "surface": "İnsanın kendi iradesiyle (özgür irade) kötülükten ve felaketten kaçabileceği inancı.",
-          "shadowTruth": "Çoğu zaman korktuğumuz şeyi yaratma eylemi, ondan kaçmaya çalışırken başlar. Kaçış reaksiyonu panik, inkar ve körlük yaratır; bu körlük, bizzat kaçılmak istenen tuzağın içine düşmenin ana sebebidir."
-        },
-        {
-          "quote": "Sınırsız güce ve bilgiye ulaşan kişi, ruhunu köleliğe mahkum eder.",
-          "source": "Goethe (Faust)",
-          "surface": "Her şeyi bilmenin ve dünyaya hükmetmenin insana mutlak özgürlük getireceği arzusu.",
-          "shadowTruth": "Dünyevi hakimiyet ve sınırları aşma hırsı (Faustiyen pazarlık), mecburi olarak insani değerlerin (vicdan, sevgi, huzur) şeytani bir bedelle feda edilmesini gerektirir. Elde edilen dışsal güç, aslında içsel bir kölelik kontratıdır."
+          "quote": "Faust'un şeytanla yaptığı anlaşma, insanın kendi hırsına teslim oluşudur.",
+          "source": "Goethe (Faust) / Edebi Arketip",
+          "surface": "Dışsal bir şer odağı olan şeytanın (Mefistofeles), masum bir bilgini kandırarak ruhunu ele geçirmesi.",
+          "shadowTruth": "Şeytan, Faust'un kendi içindeki sınırsız bilme, tatmin olma ve güç kazanma arzusunun yansımasıdır. İnsan, nefsindeki aşırı hırsları doyurmak adına ahlaki değerlerini ve vicdanını (ruhunu) kendi isteğiyle feda eder. Mefistofeles, dışsal bir düşman değil, insanın kendi karanlık arzusudur."
         },
         {
           "quote": "Güneşe en çok yaklaşan, kanatları ilk eriyecek olandır.",
@@ -263,6 +317,18 @@
           "source": "Yunan Mitolojisi (Prometheus)",
           "surface": "Teknolojik ilerlemenin ve bilginin insanlığı her zaman refaha, mutluluğa ve aydınlığa ulaştıracağı inancı.",
           "shadowTruth": "Tanrısal gücü (ateşi) çalmak, insanın doğanın dengesini bozarak kendi felaketini hazırlamasına yol açar. Bilgi ve teknoloji (ateş) insanı özgürleştirmez; aksine onu bitmek bilmeyen arzulara, nükleer yıkımlara ve her gün karaciğerini yiyen kartallara (varoluşsal acılara ve sorumluluk zincirlerine) mahkum eder. İlerleme, kendi işkenceni yaratmaktır."
+        },
+        {
+          "quote": "Narkissos'un kendi yansımasına aşık olması bencillik değil, bir öz-yabancılaşmadır.",
+          "source": "Mitolojik Arketip (Nergis Efsanesi)",
+          "surface": "Narsist bireylerin kendilerini aşırı derecede sevdikleri ve kendilerine hayran oldukları fikri.",
+          "shadowTruth": "Narsist kişi aslında gerçek özünü sevemez; o sadece dışarıdan onay alan sahte imajına (yansımasına) aşıktır. Kendi illüzyonuna hapsolmuş bu sevgi, derin bir içsel yetersizliğin ve kendini görememenin getirdiği bir trajedidir."
+        },
+        {
+          "quote": "Sfenks'in bilmecesi, insanın ta kendisidir.",
+          "source": "Yunan Mitolojisi (Oidipus ve Sfenks)",
+          "surface": "Canavarların sorduğu zor bilmecelerin sadece zekayı test eden dışsal engeller olduğu fikri.",
+          "shadowTruth": "Hayatın karşımıza çıkardığı en büyük krizler ve bilmeceler, aslında kendi derinliklerimizde yatan karanlığı ve doğamızı çözmemizle ilgilidir. Kendi içsel bilmecesini (insan ne olduğunu) çözemeyen kişi, canavarın (kendi gölgesinin) kurbanı olmaya mahkumdur."
         }
       ]
     },
@@ -300,6 +366,18 @@
           "source": "Friedrich Nietzsche",
           "surface": "Düzenli, pürüzsüz ve çatışmasız bir zihin yapısının üretkenlik ve başarı için en ideal ortam olduğu fikri.",
           "shadowTruth": "Gerçek yaratıcılık, deha ve aşım; düzenli ve steril alanlardan değil, kişinin kendi içindeki çelişkilerle, karanlıkla ve kaosla (gölge) yüzleşip onu dönüştürmesinden doğar. Uyum, vasatlığın; kaos ise yaratımın beşiğidir."
+        },
+        {
+          "quote": "Cehennem ötekilerdir.",
+          "source": "Jean-Paul Sartre",
+          "surface": "Başka insanların kötü, çekilmez ve düşmanca olduğu için hayatımızı cehenneme çevirdiği algısı.",
+          "shadowTruth": "Kendi hakkımızdaki tüm yargıları, değerimizi ve kimliğimizi başkalarının gözlerindeki yansımalara göre belirleriz. Kendimizi başkalarının onayına ve bakışlarına hapsetmek, kendi özgür irademizi feda ederek başkalarının zihnindeki bir tutsağa dönüşmenin varoluşsal cehennemidir."
+        },
+        {
+          "quote": "Mutlu bir Sisifos hayal etmek gerekir.",
+          "source": "Albert Camus",
+          "surface": "Sonsuza kadar bir kayayı dağın tepesine yuvarlayıp aşağı düşüşünü izleme cezasının mutlak bir işkence ve acı kaynağı olması.",
+          "shadowTruth": "Rutinin ve anlamsızlığın içinde eylemenin kendisine odaklanmak, kaderi kabullenip onu kendi iradesiyle taşımak insanı özgürleştirir. Kaya Sisifos'a aittir; mücadele etmek, insanın içini doldurmaya yeterlidir. Başkaldırı, kaderin üzerindedir."
         }
       ]
     },
@@ -337,6 +415,18 @@
           "source": "Sosyolojik Gözlem / Tarihsel Realite",
           "surface": "Ezilen sınıfların en büyük arzusunun eşitlik, evrensel adalet ve sömürünün tamamen son bulması olduğu inancı.",
           "shadowTruth": "İnsan psikolojisi hiyerarşik tahakküme meyillidir. Ezilenlerin öfkesi genellikle adaletsizliğin kendisine değil, o hiyerarşideki kendi alt konumlarınadır. Sistem değişip güç ellerine geçtiğinde, eski ezilenler genellikle yeni ezenlere dönüşerek tahakküm döngüsünü sürdürür."
+        },
+        {
+          "quote": "Kendi kendinin efendisi olamayan herkes, başkalarının kölesi olmaya mahkumdur.",
+          "source": "Friedrich Nietzsche / Siyaset Uzantıları",
+          "surface": "Köleliğin ve özgürsüzlüğün sadece dışsal baskıcı rejimler veya zorbalar tarafından dayatılması.",
+          "shadowTruth": "Birey kendi arzularını, dürtülerini ve zihnini disipline edemediğinde, sistemin yönlendirmelerine ve ucuz dopamin kaynaklarına açık hale gelir. İçsel otonomisini kuramayan kişi, dışsal otoritelerin onu yönlendirmesi için hazır bir hammaddeye dönüşür."
+        },
+        {
+          "quote": "Efendinin araçlarıyla efendinin evi asla yıkılamaz.",
+          "source": "Audre Lorde / Siyasal Stratejiler",
+          "surface": "Sistemleri ve iktidarları kendi kuralları, yasaları ve kurumları çerçevesinde kalarak reforme edebileceğimiz inancı.",
+          "shadowTruth": "Sistem, kendisini korumak için tasarlanmış kurallar ve mantık üzerine kuruludur. İktidarın kurallarına uyarak mücadele etmek, farkında olmadan o sistemin meşruiyetini onaylamak demektir. Gerçek dönüşüm, sistemin dışına çıkarak yeni paradigma ve kavramlar inşa etmekle başlar."
         }
       ]
     }
