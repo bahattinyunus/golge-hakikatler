@@ -87,11 +87,12 @@ function showHelp() {
     console.log(`${colors.bold}Kullanım:${colors.reset}`);
     console.log(`  node shadow-truth.js [parametreler]\n`);
     console.log(`${colors.bold}Parametreler:${colors.reset}`);
-    console.log(`  --random, -r       Rastgele bir gölge hakikat fısıldar.`);
-    console.log(`  --module, -m <id>  Belirtilen modül ID'sinden rastgele bir söz seçer (örn: 01, 07).`);
-    console.log(`  --search, -s <terim> Külliyatta söz, filozof veya gölge hakikat araması yapar.`);
-    console.log(`  --list, -l         Tüm modülleri ve içerik sayılarını listeler.`);
-    console.log(`  --help, -h         Bu yardım kılavuzunu görüntüler.`);
+    console.log("  --random, -r       Rastgele bir gölge hakikat fısıldar.");
+    console.log("  --module, -m <id>  Belirtilen modül ID'sinden rastgele bir söz seçer (örn: 01, 07).");
+    console.log("  --search, -s <terim> Külliyatta söz, filozof veya gölge hakikat araması yapar.");
+    console.log("  --list, -l         Tüm modülleri ve içerik sayılarını listeler.");
+    console.log("  --add, -a          Külliyata etkileşimli olarak yeni bir söz ekler.");
+    console.log("  --help, -h         Bu yardım kılavuzunu görüntüler.");
     console.log(`  (Parametresiz)     Etkileşimli felsefi menü arayüzünü başlatır.\n`);
 }
 
@@ -102,6 +103,11 @@ async function handleArgs(args, data) {
 
     if (arg === '--help' || arg === '-h') {
         showHelp();
+        return;
+    }
+
+    if (arg === '--add' || arg === '-a') {
+        await runAddQuoteWizard(data);
         return;
     }
 
@@ -352,6 +358,81 @@ function promptReturnMenu(data) {
         rl.close();
         runInteractiveMenu(data);
     });
+}
+
+// Add Quote Wizard
+async function runAddQuoteWizard(data) {
+    const rl = readline.createInterface({
+        input: process.stdin,
+        output: process.stdout
+    });
+    
+    const ask = (query) => new Promise(resolve => rl.question(query, resolve));
+    
+    try {
+        printHeader();
+        console.log(`${colors.magenta}${colors.bold}🌑 YENİ GÖLGE HAKİKAT EKLEME SİHİRBAZI${colors.reset}\n`);
+        
+        console.log(`${colors.yellow}Mevcut Modüller:${colors.reset}`);
+        data.modules.forEach(m => {
+            console.log(`  [${colors.cyan}${m.id}${colors.reset}] ${m.name}`);
+        });
+        console.log();
+        
+        let modId = "";
+        let mod = null;
+        while (!mod) {
+            modId = await ask(`${colors.yellow}Hedef Modül ID'si (Örn: 01): ${colors.reset}`);
+            modId = modId.trim().padStart(2, '0');
+            mod = data.modules.find(m => m.id === modId);
+            if (!mod) {
+                console.log(`${colors.red}Geçersiz modül ID'si. Tekrar deneyin.${colors.reset}`);
+            }
+        }
+        
+        console.log(`\n${colors.green}Seçilen Modül: ${mod.name}${colors.reset}\n`);
+        
+        const quote = (await ask(`${colors.cyan}Söz / Alıntı (Tırnaksız): ${colors.reset}`)).trim();
+        if (!quote) throw new Error("Söz boş olamaz.");
+        
+        const source = (await ask(`${colors.cyan}Kaynak (Örn: Marcus Aurelius): ${colors.reset}`)).trim();
+        if (!source) throw new Error("Kaynak boş olamaz.");
+        
+        const surface = (await ask(`${colors.cyan}Yüzeydeki Görüntü (Yanılsama): ${colors.reset}`)).trim();
+        if (!surface) throw new Error("Yüzeydeki görüntü boş olamaz.");
+        
+        const shadowTruth = (await ask(`${colors.cyan}Gölge Hakikat (Gerçek): ${colors.reset}`)).trim();
+        if (!shadowTruth) throw new Error("Gölge hakikat boş olamaz.");
+        
+        // Find corresponding markdown file in data/
+        const dataDir = path.join(__dirname, 'data');
+        const files = fs.readdirSync(dataDir);
+        const targetFilename = files.find(f => f.startsWith(modId + '-'));
+        
+        if (!targetFilename) {
+            throw new Error(`Modüle ait markdown dosyası (${modId}-*.md) bulunamadı.`);
+        }
+        
+        const filePath = path.join(dataDir, targetFilename);
+        
+        // Build markdown quote content
+        const markdownAppend = `\n\n### "${quote}"\n* **Kaynak:** ${source}\n* **Yüzeydeki Görüntü:** ${surface}\n* **Gölge Hakikat:** ${shadowTruth}`;
+        
+        // Append to file
+        fs.appendFileSync(filePath, markdownAppend, 'utf8');
+        console.log(`\n${colors.green}✔ Söz başarıyla ${targetFilename} dosyasına eklendi.${colors.reset}`);
+        
+        // Automatically sync JSON
+        console.log(`${colors.dim}Külliyat senkronize ediliyor...${colors.reset}`);
+        const { sync } = require('./sync-quotes');
+        sync();
+        
+        console.log(`${colors.green}✔ Külliyat (quotes.json) başarıyla güncellendi.${colors.reset}\n`);
+    } catch (e) {
+        console.error(`\n${colors.red}Hata: ${e.message}${colors.reset}\n`);
+    } finally {
+        rl.close();
+    }
 }
 
 // Main entry
