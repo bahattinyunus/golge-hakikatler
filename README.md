@@ -168,3 +168,7 @@ Bu proje **MIT Lisansı** ile lisanslanmıştır. Dilediğiniz gibi kullanabilir
 
 ---
 *"Gerçek, her zaman yüzeyde parlamaz; bazen onu bulmak için gölgelere inmek gerekir."*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
